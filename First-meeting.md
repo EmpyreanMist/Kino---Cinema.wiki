@@ -25,5 +25,7 @@ Pull request requires 3 reviews
 
 Camelcase for classes and variables
 
+Cinema location is in Åre
+
 Next meeting 2024-12-16 10:00
 

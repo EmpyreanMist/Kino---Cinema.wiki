@@ -21,3 +21,5 @@ Pull request requires 3 reviews
 
 Camel case for classes and variables
 
+Next meeting 2024-12-16 10:00
+

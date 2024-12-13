@@ -14,7 +14,7 @@ Jest
 
 Meetings usually around 12, can change 	
 		
-Rutines
+Routines
 Main branch is locked, requires pull request
 Pull request requires 3 reviews
 

@@ -9,6 +9,7 @@ Prettier
 ## Tech for testing:
 
 Cypress
+
 Jest
 
 

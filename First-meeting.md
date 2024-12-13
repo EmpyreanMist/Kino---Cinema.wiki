@@ -18,8 +18,11 @@ Jest
 ## Meetings usually around 12, can change 	
 		
 ## Routines
+
 Main branch is locked, requires pull request
+
 Pull request requires 3 reviews
+
 Camelcase for classes and variables
 
 Next meeting 2024-12-16 10:00

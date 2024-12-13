@@ -1,40 +1,23 @@
-First meeting:
-Vilken teknik vill vi använda?
+First meeting 2024-12-13
+
+What tech we will use
+
 ESLint?
 Sass
 Prettier
 
-	Teknik för testning
+Tech for testing:
+
 Cypress
 Jest
 
 
-Vilka tider passar alla bäst för möten?					
-Som standard klockan 12, men tid kan ändras efter behov
+Meetings usually around 12, can change 	
+		
+Rutines
+Main branch is locked, requires pull request
+Pull request requires 3 reviews
 
 
-Saker att göra 
-Göra ett tomt repo
-Ställa in GitHub Projects om vi ska använda det
-
-
-
-
-
-
-
-
-
-Rutiner för pull requests och reviews?
-3e personen som reviewar en PR mergar
-Main bransch låst för direkta push
-
-
-
-
-
-
-
-
-Camel case används för klasser och variabler
+Camel case for classes and variables
 

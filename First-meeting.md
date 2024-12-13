@@ -3,7 +3,9 @@
 ## What tech we will use
 
 ESLint?
+
 Sass
+
 Prettier
 
 ## Tech for testing:

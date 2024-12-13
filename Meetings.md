@@ -1,25 +1,23 @@
-First meeting 2024-12-13
+#First meeting 2024-12-13
 
-What tech we will use
+## What tech we will use
 
 ESLint?
 Sass
 Prettier
 
-Tech for testing:
+## Tech for testing:
 
 Cypress
 Jest
 
 
-Meetings usually around 12, can change 	
+## Meetings usually around 12, can change 	
 		
-Routines
+## Routines
 Main branch is locked, requires pull request
 Pull request requires 3 reviews
-
-
-Camel case for classes and variables
+Camelcase for classes and variables
 
 Next meeting 2024-12-16 10:00
 

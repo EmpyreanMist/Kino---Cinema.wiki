@@ -23,6 +23,7 @@
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/50
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/77
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/24
+* https://github.com/EmpyreanMist/Kino---Cinema/issues/52
 
 ## Pelle:
 

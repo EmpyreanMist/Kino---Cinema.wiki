@@ -121,7 +121,8 @@ Size: S
 28: Create a JSON-file for live events https://github.com/EmpyreanMist/Kino---Cinema/issues/65
 Size: L
 
-29: Read data from json file Size: M
+29: Read all movies from JSON file https://github.com/EmpyreanMist/Kino---Cinema/issues/81 
+Size: M
 
 
 

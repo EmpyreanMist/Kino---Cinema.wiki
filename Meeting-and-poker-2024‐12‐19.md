@@ -1,16 +1,23 @@
 ### PBI assignements 
 
 ## Jan:
+18: https://github.com/EmpyreanMist/Kino---Cinema/issues/34
 
 ## Joel:
 
 ## Kai:
+7: https://github.com/EmpyreanMist/Kino---Cinema/issues/78
+8: https://github.com/EmpyreanMist/Kino---Cinema/issues/10
 
 ## Marcus:
+14: https://github.com/EmpyreanMist/Kino---Cinema/issues/51
 
 ## Pelle:
 
 ## Christian:
+1: https://github.com/EmpyreanMist/Kino---Cinema/issues/42
+17: https://github.com/EmpyreanMist/Kino---Cinema/issues/61
+
 
 ## Nasrolla:
 

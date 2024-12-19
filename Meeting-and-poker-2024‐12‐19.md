@@ -25,6 +25,9 @@
 * https://github.com/EmpyreanMist/Kino---Cinema/issues/52
 
 ## Pelle:
+* https://github.com/EmpyreanMist/Kino---Cinema/issues/47
+* https://github.com/EmpyreanMist/Kino---Cinema/issues/57
+* https://github.com/EmpyreanMist/Kino---Cinema/issues/73
 
 ## Christian:
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/42

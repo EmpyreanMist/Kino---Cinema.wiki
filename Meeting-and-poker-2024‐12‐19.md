@@ -102,25 +102,19 @@ Size: XS
 23: Create section for reviews https://github.com/EmpyreanMist/Kino---Cinema/issues/49
 Size: L
 
-24: Footer design https://github.com/EmpyreanMist/Kino---Cinema/issues/37
+24: Create button to href to all movies page https://github.com/EmpyreanMist/Kino---Cinema/issues/47
 Size: M
 
-25: Footer links https://github.com/EmpyreanMist/Kino---Cinema/issues/38
-Size: M
-
-26: Create button to href to all movies page https://github.com/EmpyreanMist/Kino---Cinema/issues/47
-Size: M
-
-27: Sass hover effect https://github.com/EmpyreanMist/Kino---Cinema/issues/32
+25: Sass hover effect https://github.com/EmpyreanMist/Kino---Cinema/issues/32
 Size: S
 
-28: Add picture underneath header nav in home page https://github.com/EmpyreanMist/Kino---Cinema/issues/73
+26: Add picture underneath header nav in home page https://github.com/EmpyreanMist/Kino---Cinema/issues/73
 Size: XS
 
-29: Navigate to the Home Page via Logo https://github.com/EmpyreanMist/Kino---Cinema/issues/67
+27: Navigate to the Home Page via Logo https://github.com/EmpyreanMist/Kino---Cinema/issues/67
 Size: S
 
-30: Create a JSON-file for live events https://github.com/EmpyreanMist/Kino---Cinema/issues/65
+28: Create a JSON-file for live events https://github.com/EmpyreanMist/Kino---Cinema/issues/65
 Size: L
 
 

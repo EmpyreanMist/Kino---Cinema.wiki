@@ -12,6 +12,8 @@
 ## Kai:
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/78
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/10
+*  https://github.com/EmpyreanMist/Kino---Cinema/issues/45
+
 
 ## Marcus:
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/51

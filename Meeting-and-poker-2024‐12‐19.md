@@ -8,6 +8,8 @@
 
 ## Joel:
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/17
+*  https://github.com/EmpyreanMist/Kino---Cinema/issues/30
+*  
 
 ## Kai:
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/78

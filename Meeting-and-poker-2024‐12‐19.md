@@ -28,6 +28,7 @@
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/42
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/61
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/65
+*  https://github.com/EmpyreanMist/Kino---Cinema/issues/49
 
 
 ## Nasrolla:

@@ -1,28 +1,28 @@
 ### PBI assignements 
 
 ## Jan:
-* 18: https://github.com/EmpyreanMist/Kino---Cinema/issues/34
-* 29: https://github.com/EmpyreanMist/Kino---Cinema/issues/67
-* 4: https://github.com/EmpyreanMist/Kino---Cinema/issues/68
+*  https://github.com/EmpyreanMist/Kino---Cinema/issues/34
+*  https://github.com/EmpyreanMist/Kino---Cinema/issues/67
+*  https://github.com/EmpyreanMist/Kino---Cinema/issues/68
 
 
 ## Joel:
-* 16: https://github.com/EmpyreanMist/Kino---Cinema/issues/17
+*  https://github.com/EmpyreanMist/Kino---Cinema/issues/17
 
 ## Kai:
-* 7: https://github.com/EmpyreanMist/Kino---Cinema/issues/78
-* 8: https://github.com/EmpyreanMist/Kino---Cinema/issues/10
+*  https://github.com/EmpyreanMist/Kino---Cinema/issues/78
+*  https://github.com/EmpyreanMist/Kino---Cinema/issues/10
 
 ## Marcus:
-* 14: https://github.com/EmpyreanMist/Kino---Cinema/issues/51
-* 13: https://github.com/EmpyreanMist/Kino---Cinema/issues/50
+*  https://github.com/EmpyreanMist/Kino---Cinema/issues/51
+*  https://github.com/EmpyreanMist/Kino---Cinema/issues/50
 
 ## Pelle:
 
 ## Christian:
-* 1: https://github.com/EmpyreanMist/Kino---Cinema/issues/42
-* 17: https://github.com/EmpyreanMist/Kino---Cinema/issues/61
-* 30: https://github.com/EmpyreanMist/Kino---Cinema/issues/65
+*  https://github.com/EmpyreanMist/Kino---Cinema/issues/42
+*  https://github.com/EmpyreanMist/Kino---Cinema/issues/61
+*  https://github.com/EmpyreanMist/Kino---Cinema/issues/65
 
 
 ## Nasrolla:

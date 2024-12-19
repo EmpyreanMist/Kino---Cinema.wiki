@@ -9,7 +9,7 @@
 ## Joel:
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/17
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/30
-*  
+*  https://github.com/EmpyreanMist/Kino---Cinema/issues/62 
 
 ## Kai:
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/78
@@ -20,7 +20,8 @@
 ## Marcus:
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/51
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/50
-* https://github.com/EmpyreanMist/Kino---Cinema/issues/77
+*  https://github.com/EmpyreanMist/Kino---Cinema/issues/77
+*  https://github.com/EmpyreanMist/Kino---Cinema/issues/24
 
 ## Pelle:
 
@@ -91,7 +92,7 @@ Size: M
 Size: L
 
 19: Add a event that minimize the search form when it is not used in navbar https://github.com/EmpyreanMist/Kino---Cinema/issues/62
-Size: XXL
+Size: XL
 
 20: Search form on top of page https://github.com/EmpyreanMist/Kino---Cinema/issues/24
 Size: M

@@ -1,0 +1,114 @@
+### PBI assignements 
+
+## Jan:
+
+## Joel:
+
+## Kai:
+
+## Marcus:
+
+## Pelle:
+
+## Christian:
+
+## Nasrolla:
+
+
+Planing poker values:
+
+1: Homepage create html structure https://github.com/EmpyreanMist/Kino---Cinema/issues/42
+Size: M
+
+2: Homepage create layout https://github.com/EmpyreanMist/Kino---Cinema/issues/43
+Size: M
+
+3: Homepage create layout https://github.com/EmpyreanMist/Kino---Cinema/issues/43
+Size: L
+
+4: Style moviecards https://github.com/EmpyreanMist/Kino---Cinema/issues/68
+Size: L
+
+5: Show top 3 upcoming movies https://github.com/EmpyreanMist/Kino---Cinema/issues/46
+Size: L
+
+6: Create click event for detailed information section in moviemodal https://github.com/EmpyreanMist/Kino---Cinema/issues/57
+Size: L
+
+7: Footer layout https://github.com/EmpyreanMist/Kino---Cinema/issues/78
+Size: M
+
+8: Footer style https://github.com/EmpyreanMist/Kino---Cinema/issues/10
+Size: M
+
+9: Show top 3 movie cards https://github.com/EmpyreanMist/Kino---Cinema/issues/45
+Size: L
+
+10: Layout show all movies https://github.com/EmpyreanMist/Kino---Cinema/issues/14 FÖRTYDLIGA
+Size: ?
+
+11: Style "all movies" page https://github.com/EmpyreanMist/Kino---Cinema/issues/79
+Size: XL
+
+12: Header links https://github.com/EmpyreanMist/Kino---Cinema/issues/35
+Size: S
+
+13: Create modalbox for moviecards https://github.com/EmpyreanMist/Kino---Cinema/issues/50
+Size: S
+
+14: Create click event for movie cards and add divs with info dynamically to movie modal https://github.com/EmpyreanMist/Kino---Cinema/issues/51
+Size: XL
+
+15: Style divs in moviemodals https://github.com/EmpyreanMist/Kino---Cinema/issues/52
+Size: XL
+
+16: Json-file to store movie data https://github.com/EmpyreanMist/Kino---Cinema/issues/17
+Size: L
+
+17: Create click event that exits movie modal https://github.com/EmpyreanMist/Kino---Cinema/issues/61
+Size: M
+
+18: Header design WideScreen https://github.com/EmpyreanMist/Kino---Cinema/issues/34
+Size: L
+
+19: Add a event that minimize the search form when it is not used in navbar https://github.com/EmpyreanMist/Kino---Cinema/issues/62
+Size: XXL
+
+20: Search form on top of page https://github.com/EmpyreanMist/Kino---Cinema/issues/24
+Size: M
+
+21: Code a placeholder for live events in the cinema https://github.com/EmpyreanMist/Kino---Cinema/issues/48
+Size: L
+
+22: Sass variables https://github.com/EmpyreanMist/Kino---Cinema/issues/30
+Size: XS
+
+23: Create section for reviews https://github.com/EmpyreanMist/Kino---Cinema/issues/49
+Size: L
+
+24: Footer design https://github.com/EmpyreanMist/Kino---Cinema/issues/37
+Size: M
+
+25: Footer links https://github.com/EmpyreanMist/Kino---Cinema/issues/38
+Size: M
+
+26: Create button to href to all movies page https://github.com/EmpyreanMist/Kino---Cinema/issues/47
+Size: M
+
+27: Sass hover effect https://github.com/EmpyreanMist/Kino---Cinema/issues/32
+Size: S
+
+28: Add picture underneath header nav in home page https://github.com/EmpyreanMist/Kino---Cinema/issues/73
+Size: XS
+
+29: Navigate to the Home Page via Logo https://github.com/EmpyreanMist/Kino---Cinema/issues/67
+Size: S
+
+30: Create a JSON-file for live events https://github.com/EmpyreanMist/Kino---Cinema/issues/65
+Size: L
+
+
+
+
+
+

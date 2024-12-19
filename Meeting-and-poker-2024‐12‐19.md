@@ -39,7 +39,7 @@ Size: M
 2: Homepage create layout https://github.com/EmpyreanMist/Kino---Cinema/issues/43
 Size: M
 
-3: Homepage create layout https://github.com/EmpyreanMist/Kino---Cinema/issues/43
+3: Create movie cards https://github.com/EmpyreanMist/Kino---Cinema/issues/77
 Size: L
 
 4: Style moviecards https://github.com/EmpyreanMist/Kino---Cinema/issues/68

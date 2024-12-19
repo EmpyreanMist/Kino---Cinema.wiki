@@ -6,6 +6,7 @@
 
 
 ## Joel:
+16: https://github.com/EmpyreanMist/Kino---Cinema/issues/17
 
 ## Kai:
 7: https://github.com/EmpyreanMist/Kino---Cinema/issues/78
@@ -20,6 +21,7 @@
 ## Christian:
 1: https://github.com/EmpyreanMist/Kino---Cinema/issues/42
 17: https://github.com/EmpyreanMist/Kino---Cinema/issues/61
+30: https://github.com/EmpyreanMist/Kino---Cinema/issues/65
 
 
 ## Nasrolla:

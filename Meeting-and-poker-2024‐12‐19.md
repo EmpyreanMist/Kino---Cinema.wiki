@@ -34,13 +34,12 @@
 
 
 ## Nasrolla:
-*  Homepage create html structure
-   https://github.com/EmpyreanMist/Kino---Cinema/issues/42
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/43
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/73
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/46
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/79
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/35
+*  https://github.com/EmpyreanMist/Kino---Cinema/issues/82
 
 
 Planing poker values:
@@ -49,7 +48,7 @@ Planing poker values:
 Size: M (Tagen)
 
 2: Homepage create layout https://github.com/EmpyreanMist/Kino---Cinema/issues/43
-Size: M (tagen)
+Size: M (tagen) Nasrolla
 
 3: Create movie cards https://github.com/EmpyreanMist/Kino---Cinema/issues/77
 Size: L (Tagen)
@@ -58,7 +57,7 @@ Size: L (Tagen)
 Size: L (Tagen)
 
 5: Show top 3 upcoming movies https://github.com/EmpyreanMist/Kino---Cinema/issues/46
-Size: L (Tagen)
+Size: L (Tagen) Nasrolla
 
 6: Create click event for detailed information section in moviemodal https://github.com/EmpyreanMist/Kino---Cinema/issues/57
 Size: L 
@@ -76,10 +75,10 @@ Size: L (Tagen)
 Size: ?
 
 11: Style "all movies" page https://github.com/EmpyreanMist/Kino---Cinema/issues/79
-Size: XL (Tagen)
+Size: XL (Tagen) Nasrolla
 
 12: Header links https://github.com/EmpyreanMist/Kino---Cinema/issues/35
-Size: S (Tagen)
+Size: S (Tagen) Nasrolla
 
 13: Create modalbox for moviecards https://github.com/EmpyreanMist/Kino---Cinema/issues/50
 Size: S (Tagen)
@@ -121,7 +120,7 @@ Size: M
 Size: S
 
 26: Add picture underneath header nav in home page https://github.com/EmpyreanMist/Kino---Cinema/issues/73
-Size: XS
+Size: XS (Tagen) Nasrolla
 
 27: Navigate to the Home Page via Logo https://github.com/EmpyreanMist/Kino---Cinema/issues/67
 Size: S (Tagen)
@@ -131,6 +130,9 @@ Size: L (Tagen)
 
 29: Read all movies from JSON file https://github.com/EmpyreanMist/Kino---Cinema/issues/81 
 Size: M (Tagen)
+
+30: create buy ticket modal https://github.com/EmpyreanMist/Kino---Cinema/issues/82
+Size: ? (Tagen) Nasrolla
 
 
 

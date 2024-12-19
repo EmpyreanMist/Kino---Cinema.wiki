@@ -89,7 +89,7 @@ Size: L
 Size: M
 
 18: Header design WideScreen https://github.com/EmpyreanMist/Kino---Cinema/issues/34
-Size: L
+Size: L (tagen)
 
 19: Add a event that minimize the search form when it is not used in navbar https://github.com/EmpyreanMist/Kino---Cinema/issues/62
 Size: XL
@@ -120,6 +120,8 @@ Size: S
 
 28: Create a JSON-file for live events https://github.com/EmpyreanMist/Kino---Cinema/issues/65
 Size: L
+
+29: Read data from json file Size: M
 
 
 

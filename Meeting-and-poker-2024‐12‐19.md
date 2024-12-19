@@ -16,6 +16,7 @@
 ## Marcus:
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/51
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/50
+* https://github.com/EmpyreanMist/Kino---Cinema/issues/77
 
 ## Pelle:
 

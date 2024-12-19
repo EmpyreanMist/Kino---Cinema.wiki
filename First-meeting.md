@@ -8,8 +8,6 @@ Sass
 
 Prettier
 
-Vite
-
 ## Tech for testing:
 
 Cypress

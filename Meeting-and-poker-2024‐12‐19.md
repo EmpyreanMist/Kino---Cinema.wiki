@@ -39,9 +39,8 @@
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/43
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/73
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/46
-
-*
-*
+*  https://github.com/EmpyreanMist/Kino---Cinema/issues/79
+*  https://github.com/EmpyreanMist/Kino---Cinema/issues/35
 
 
 Planing poker values:
@@ -50,7 +49,7 @@ Planing poker values:
 Size: M (Tagen)
 
 2: Homepage create layout https://github.com/EmpyreanMist/Kino---Cinema/issues/43
-Size: M (Prio)
+Size: M (tagen)
 
 3: Create movie cards https://github.com/EmpyreanMist/Kino---Cinema/issues/77
 Size: L (Tagen)
@@ -59,7 +58,7 @@ Size: L (Tagen)
 Size: L (Tagen)
 
 5: Show top 3 upcoming movies https://github.com/EmpyreanMist/Kino---Cinema/issues/46
-Size: L
+Size: L (Tagen)
 
 6: Create click event for detailed information section in moviemodal https://github.com/EmpyreanMist/Kino---Cinema/issues/57
 Size: L 
@@ -77,10 +76,10 @@ Size: L (Tagen)
 Size: ?
 
 11: Style "all movies" page https://github.com/EmpyreanMist/Kino---Cinema/issues/79
-Size: XL
+Size: XL (Tagen)
 
 12: Header links https://github.com/EmpyreanMist/Kino---Cinema/issues/35
-Size: S
+Size: S (Tagen)
 
 13: Create modalbox for moviecards https://github.com/EmpyreanMist/Kino---Cinema/issues/50
 Size: S (Tagen)

@@ -2,6 +2,8 @@
 
 ## Jan:
 18: https://github.com/EmpyreanMist/Kino---Cinema/issues/34
+29: https://github.com/EmpyreanMist/Kino---Cinema/issues/67
+
 
 ## Joel:
 

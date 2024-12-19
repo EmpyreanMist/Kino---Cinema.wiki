@@ -41,7 +41,7 @@ Planing poker values:
 Size: M (Tagen)
 
 2: Homepage create layout https://github.com/EmpyreanMist/Kino---Cinema/issues/43
-Size: M
+Size: M (Prio)
 
 3: Create movie cards https://github.com/EmpyreanMist/Kino---Cinema/issues/77
 Size: L (Tagen)
@@ -53,7 +53,7 @@ Size: L (Tagen)
 Size: L
 
 6: Create click event for detailed information section in moviemodal https://github.com/EmpyreanMist/Kino---Cinema/issues/57
-Size: L
+Size: L 
 
 7: Footer layout https://github.com/EmpyreanMist/Kino---Cinema/issues/78
 Size: M (Tagen)
@@ -122,7 +122,7 @@ Size: S (Tagen)
 Size: L (Tagen)
 
 29: Read all movies from JSON file https://github.com/EmpyreanMist/Kino---Cinema/issues/81 
-Size: M
+Size: M (Tagen)
 
 
 

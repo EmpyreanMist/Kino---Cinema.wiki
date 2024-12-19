@@ -62,7 +62,7 @@ Size: M (Tagen)
 Size: M (Tagen)
 
 9: Show top 3 movie cards https://github.com/EmpyreanMist/Kino---Cinema/issues/45
-Size: L (TAgen)
+Size: L (Tagen)
 
 10: Layout show all movies https://github.com/EmpyreanMist/Kino---Cinema/issues/14 FÖRTYDLIGA
 Size: ?

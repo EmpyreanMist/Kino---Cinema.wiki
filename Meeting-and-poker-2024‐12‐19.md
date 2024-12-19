@@ -34,6 +34,15 @@
 
 
 ## Nasrolla:
+*  Homepage create html structure
+   https://github.com/EmpyreanMist/Kino---Cinema/issues/42
+*  Homepage create layout 
+   https://github.com/EmpyreanMist/Kino---Cinema/issues/43
+*  Add picture underneath header nav in home page 
+   https://github.com/EmpyreanMist/Kino---Cinema/issues/73
+*
+*
+*
 
 
 Planing poker values:

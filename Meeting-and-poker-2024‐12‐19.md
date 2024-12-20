@@ -44,6 +44,7 @@
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/35
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/82
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/14
+*  https://github.com/EmpyreanMist/Kino---Cinema/issues/48
 
 
 Planing poker values:
@@ -109,7 +110,7 @@ Size: XL (Tagen)
 Size: M (Tagen)
 
 21: Code a placeholder for live events in the cinema https://github.com/EmpyreanMist/Kino---Cinema/issues/48
-Size: L
+Size: L (Tagen) Nasrolla
 
 22: Sass variables https://github.com/EmpyreanMist/Kino---Cinema/issues/30
 Size: XS (Tagen)

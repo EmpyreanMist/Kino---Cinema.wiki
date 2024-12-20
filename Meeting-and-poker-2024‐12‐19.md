@@ -43,6 +43,7 @@
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/35
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/14
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/48
+*  https://github.com/EmpyreanMist/Kino---Cinema/issues/32
 
 
 Planing poker values:
@@ -120,7 +121,7 @@ Size: L (Tagen)
 Size: M
 
 25: Sass hover effect https://github.com/EmpyreanMist/Kino---Cinema/issues/32
-Size: S
+Size: S (Tagen) Nasrolla
 
 26: Add picture underneath header nav in home page https://github.com/EmpyreanMist/Kino---Cinema/issues/73
 Size: XS (Tagen) Pelle

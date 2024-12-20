@@ -38,7 +38,6 @@
 
 ## Nasrolla:
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/43
-*  https://github.com/EmpyreanMist/Kino---Cinema/issues/73
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/46
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/79
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/35
@@ -124,7 +123,7 @@ Size: M
 Size: S
 
 26: Add picture underneath header nav in home page https://github.com/EmpyreanMist/Kino---Cinema/issues/73
-Size: XS (Tagen) Nasrolla
+Size: XS (Tagen) Pelle
 
 27: Navigate to the Home Page via Logo https://github.com/EmpyreanMist/Kino---Cinema/issues/67
 Size: S (Tagen)

@@ -42,7 +42,6 @@
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/46
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/79
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/35
-*  https://github.com/EmpyreanMist/Kino---Cinema/issues/82
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/14
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/48
 

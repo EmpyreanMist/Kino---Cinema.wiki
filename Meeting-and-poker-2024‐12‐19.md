@@ -43,6 +43,7 @@
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/79
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/35
 *  https://github.com/EmpyreanMist/Kino---Cinema/issues/82
+*  https://github.com/EmpyreanMist/Kino---Cinema/issues/14
 
 
 Planing poker values:
@@ -75,7 +76,7 @@ Size: M (Tagen)
 Size: L (Tagen)
 
 10: Layout show all movies https://github.com/EmpyreanMist/Kino---Cinema/issues/14 FÖRTYDLIGA
-Size: ?
+Size: ? (Tagen) Nasrolla
 
 11: Style "all movies" page https://github.com/EmpyreanMist/Kino---Cinema/issues/79
 Size: XL (Tagen) Nasrolla
